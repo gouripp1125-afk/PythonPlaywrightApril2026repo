@@ -1,0 +1,3 @@
+const x
+x=4
+console.log(x);
